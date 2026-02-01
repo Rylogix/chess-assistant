@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chess Assistant</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="title-row">
+        <div class="title">Chess Assistant</div>
+        <button class="sidepanel-btn" id="openSidePanel" title="Open in side panel">↔</button>
+      </div>
+      <div class="status-row">
+        <div class="status" id="status">Waiting for board</div>
+        <div class="calc" id="calc">Calculating: 00:00:00<span class="thinking" id="thinking">…</span></div>
+      </div>
+      <div class="connection" id="connection">Connection: --</div>
+    </header>
+
+    <section class="board-section">
+      <div class="board" id="board" aria-label="Suggested move board"></div>
+    </section>
+    <footer class="footer">
+      Made by <a href="https://rylogix.com" target="_blank" rel="noreferrer">Rylogix</a>
+    </footer>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
